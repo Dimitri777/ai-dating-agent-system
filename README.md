@@ -62,6 +62,7 @@ the every-other-day cadence and hard caps.
 
 ## Repository layout
 
+- [PROMPT.md](PROMPT.md) — the prompt that creates this system
 - [docs/system.md](docs/system.md) — full operating rules
 - [docs/kpi.md](docs/kpi.md) — funnel schema and KPI definitions
 - [templates/messages.md](templates/messages.md) — message templates
