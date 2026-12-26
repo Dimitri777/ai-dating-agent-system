@@ -1,0 +1,26 @@
+# Example configuration for one scheduled run. Real credentials, account
+# identifiers and the private KPI spreadsheet link are never committed.
+schedule:
+  cadence: every_other_day
+  local_time: "20:00"
+  timezone: Europe/Moscow
+platforms:
+  - name: mamba
+    likes_filter: { gender: women, age_min: 18, age_max: 25 }
+    message_age: { min: 18, max: 27 }
+  - name: vk_dating
+    likes_filter: { gender: women, age_min: 18, age_max: 25 }
+    message_age: { min: 18, max: 27 }
+caps_per_platform:
+  likes: 30
+  outgoing_messages: 30
+rules:
+  mutual_matches_only: true
+  block_intimate_services_and_spam: true
+  block_on_decline: false
+  max_follow_ups_after_silence: 1
+  share_owner_phone_or_address: false
+  paid_features: false
+  profile_changes_require_owner_approval: true
+goal:
+  messages_to_phone_or_meeting: 4
