@@ -1,5 +1,7 @@
 # AI Dating Agent System
 
+English · [Русский](README.ru.md)
+
 An experiment in delegating the routine part of online dating to an AI agent:
 likes, first messages to mutual matches, follow-ups, and carrying a short
 conversation to a phone number or an agreed meeting — while the human only
@@ -62,7 +64,8 @@ the every-other-day cadence and hard caps.
 
 ## Repository layout
 
-- [PROMPT.md](PROMPT.md) — the prompt that creates this system
+- [PROMPT.md](PROMPT.md) — the prompt that creates this system ([русская версия](PROMPT.ru.md))
+- [README.ru.md](README.ru.md) — русская версия этого README, [docs/system.ru.md](docs/system.ru.md), [docs/kpi.ru.md](docs/kpi.ru.md), [templates/messages.ru.md](templates/messages.ru.md)
 - [docs/system.md](docs/system.md) — full operating rules
 - [docs/kpi.md](docs/kpi.md) — funnel schema and KPI definitions
 - [templates/messages.md](templates/messages.md) — message templates
